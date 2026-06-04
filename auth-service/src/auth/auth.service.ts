@@ -32,7 +32,7 @@ export class AuthService {
                 username,
                 user_id: crypto.randomUUID(),
                 email,
-                country: country || 'unknonwn',
+                country: country || 'unknown',
                 password: hashedPassword,
                 role:'USER',
             },

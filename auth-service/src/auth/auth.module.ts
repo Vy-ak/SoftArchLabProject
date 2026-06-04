@@ -8,7 +8,7 @@ import { JwtStrategy } from './jwt.strategy';
 @Module({
   imports:[
     JwtModule.register({
-      secret:'RAHASIA_WSPEEDRUN',
+      secret:'RAHASIA_JWT_WSPEEDRUN',
       signOptions:{expiresIn:'1d'},
     }),
   ],
